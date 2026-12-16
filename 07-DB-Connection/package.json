@@ -17,8 +17,10 @@
   },
   "homepage": "https://github.com/imArslanDev/Express.js#readme",
   "dependencies": {
+    "dotenv": "^18.0.10",
     "ejs": "^7.0.2",
     "express": "^5.3.0",
+    "mongoose": "^9.13.5",
     "multer": "^2.5.0"
   },
   "devDependencies": {
